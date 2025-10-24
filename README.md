@@ -51,6 +51,6 @@ All application logic is managed in TodoContext.tsx using React Context API.
 | `removeTodo(id)`    | Removes a todo by its ID          |
 | `statusChanger(id)` | Toggles a todo's completion state |
 
-##Author
+## Author
 
 Developed with ❤️ by Jahan
